@@ -1,0 +1,32 @@
+{
+  "name": "email-classifier",
+  "version": "1.0.0",
+  "description": "Email classification app using Gmail API and OpenAI",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "next": "^14.2.0",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0",
+    "next-auth": "^5.0.0-beta.22",
+    "googleapis": "^140.0.0",
+    "langchain": "^0.2.0",
+    "@langchain/openai": "^0.2.0",
+    "openai": "^4.52.0",
+    "lucide-react": "^0.263.1"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.19",
+    "postcss": "^8.4.38",
+    "tailwindcss": "^3.4.3",
+    "eslint": "^8.57.0",
+    "eslint-config-next": "^14.2.0"
+  }
+}
